@@ -88,3 +88,10 @@ Customer-Churn-Analysis/
 
 ## Conclusion
 This project demonstrates practical skills in data cleaning, exploratory data analysis, customer behaviour analysis, DAX measures and interactive Power BI dashboard development.
+## Power BI Dashboard
+
+### Page 1 – Executive Overview
+![Executive Overview](dashboard/page1_executive_overview.png)
+
+### Page 2 – Customer Engagement & Usage Analysis
+![Customer Engagement Analysis](dashboard/page2_customer_engagement.png)
