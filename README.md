@@ -66,17 +66,11 @@ The dashboard contains two pages:
 ```text
 Customer-Churn-Analysis/
 │
-├── data/
-│   └── customer_churn_final.csv
-│
-├── notebooks/
-│   └── customer_churn_analysis.ipynb
-│
-├── dashboard/
-│   ├── customer_churn_dashboard.pbix
-│   ├── page1_executive_overview.png
-│   └── page2_customer_engagement.png
-│
+├── customer_churn_final.csv
+├── customer_churn_analysis.ipynb
+├── Customer_Churn_Analysis.pbix
+├── page1_executive_overview.png
+├── page2_customer_engagement.png
 └── README.md
 ```
 
