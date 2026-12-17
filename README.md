@@ -73,7 +73,14 @@ Customer-Churn-Analysis/
 ├── page2_customer_engagement.png
 └── README.md
 ```
+## Project Files
 
+- [Python Analysis Notebook](customer_churn_analysis.ipynb)
+- [Power BI Dashboard](Customer_Churn_Analysis.pbix)
+- [Cleaned Dataset](customer_churn_final.csv)
+- [Executive Overview Screenshot](page1_executive_overview.png)
+- [Customer Engagement Screenshot](page2_customer_engagement.png)
+  
 ## Limitations
 - The dataset represents a simulated business scenario, not official Peloton customer data.
 - Findings describe associations and do not establish causation.
